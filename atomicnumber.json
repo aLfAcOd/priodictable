@@ -1,0 +1,1785 @@
+{
+  "1": {
+    "symbol": "H",
+    "name": "هیدروژن",
+    "atomic_mass": "1.008",
+    "category": "nonmetal",
+    "appearance": "گاز بی‌رنگ",
+    "properties": "سبک‌ترین عنصر؛ قابل اشتعال؛ پایه شیمی آلی؛ اساسی برای حیات؛ دو اتم آن یک مولکول تشکیل می‌دهند",
+    "notable_compounds": [
+      "H2O",
+      "HCl"
+    ],
+    "notable_reactions": [
+      "2H2 + O2 → 2H2O",
+      "H2 + Cl2 → 2HCl",
+      "2H2 + 2Na → 2NaH",
+      "H2 + F2 → 2HF",
+      "C + H2O → CO + H2"
+    ],
+    "atomic_radius": "53",
+    "group": 1,
+    "period": 1
+  },
+  "2": {
+    "symbol": "He",
+    "name": "هلیوم",
+    "atomic_mass": "4.0026",
+    "category": "noble_gas",
+    "appearance": "گاز بی‌رنگ",
+    "properties": "کم‌واکنش؛ سبک‌ترین گاز نجیب؛ نقطهٔ غلیان بسیار پایین؛ کاربرد در بالون‌ها",
+    "notable_compounds": [],
+    "notable_reactions": [],
+    "atomic_radius": "31",
+    "group": 18,
+    "period": 1
+  },
+  "3": {
+    "symbol": "Li",
+    "name": "لیتیم",
+    "atomic_mass": "6.94",
+    "category": "alkali_metal",
+    "appearance": "فلز نقره‌ای-روشن",
+    "properties": "سبک‌ترین فلز؛ بسیار واکنش‌پذیر؛ با آب شدیداً واکنش می‌دهد؛ تراکم بسیار کم",
+    "notable_compounds": [
+      "Li2CO3"
+    ],
+    "notable_reactions": [
+      "2Li + 2H2O → 2LiOH + H2",
+      "2Li + O2 → Li2O2",
+      "2Li + Cl2 → 2LiCl",
+      "2Li + 2NH3 → 2LiNH2 + H2"
+    ],
+    "atomic_radius": "145",
+    "group": 1,
+    "period": 2
+  },
+  "4": {
+    "symbol": "Be",
+    "name": "بریلیم",
+    "atomic_mass": "9.0122",
+    "category": "transition_metal",
+    "appearance": "فلز سخت خاکستری-سفید",
+    "properties": "سخت و سبک؛ بسیار سمی؛ مقاوم به دما؛ کاربرد در هسته‌ای و الکترونیک",
+    "notable_compounds": [
+      "BeO"
+    ],
+    "notable_reactions": [
+      "2Be + O2 → 2BeO",
+      "Be + Cl2 → BeCl2"
+    ],
+    "atomic_radius": "112",
+    "group": 2,
+    "period": 2
+  },
+  "5": {
+    "symbol": "B",
+    "name": "بور",
+    "atomic_mass": "10.81",
+    "category": "metalloid",
+    "appearance": "جامد سیاه-قهوه‌ای",
+    "properties": "شبه‌فلز؛ نیم‌رسانا؛ بدون نقطهٔ ذوب مشخص؛ در مواد شیشه‌ای و سفالی کاربرد دارد",
+    "notable_compounds": [
+      "B2O3",
+      "H3BO3"
+    ],
+    "notable_reactions": [
+      "2B + 3Cl2 → 2BCl3",
+      "B + 1.5O2 → B2O3"
+    ],
+    "atomic_radius": "87",
+    "group": 13,
+    "period": 2
+  },
+  "6": {
+    "symbol": "C",
+    "name": "کربن",
+    "atomic_mass": "12.011",
+    "category": "nonmetal",
+    "appearance": "گرافیت (سیاه)، الماس (شفاف)",
+    "properties": "چهار ظرفیتی؛ پایهٔ شیمی آلی؛ تشکیل آلیاژهای متعددی؛ الماس و گرافیت از آن است",
+    "notable_compounds": [
+      "CO2",
+      "CH4"
+    ],
+    "notable_reactions": [
+      "C + O2 → CO2",
+      "C + H2O → CO + H2",
+      "C + Cl2 → CCl4",
+      "C + 2S → CS2"
+    ],
+    "atomic_radius": "77",
+    "group": 14,
+    "period": 2
+  },
+  "7": {
+    "symbol": "N",
+    "name": "نیتروژن",
+    "atomic_mass": "14.007",
+    "category": "nonmetal",
+    "appearance": "گاز بی‌رنگ",
+    "properties": "78% اتمسفر؛ قابل تثبیت شیمیایی؛ کمی واکنش‌پذیر؛ حیاتی برای گیاهان",
+    "notable_compounds": [
+      "NH3",
+      "NO2"
+    ],
+    "notable_reactions": [
+      "N2 + 3H2 → 2NH3",
+      "4NH3 + 3O2 → 2N2 + 6H2O",
+      "N2 + O2 → 2NO (در دمای بالا)"
+    ],
+    "atomic_radius": "71",
+    "group": 15,
+    "period": 2
+  },
+  "8": {
+    "symbol": "O",
+    "name": "اکسیژن",
+    "atomic_mass": "15.999",
+    "category": "nonmetal",
+    "appearance": "گاز بی‌رنگ",
+    "properties": "حیاتی برای تنفس؛ اکسیدکننده قوی؛ یکی از دو نوع جایگزین (دیاکسید و تری‌اکسید) دارد",
+    "notable_compounds": [
+      "H2O",
+      "CO2"
+    ],
+    "notable_reactions": [
+      "2H2 + O2 → 2H2O",
+      "2C + O2 → 2CO",
+      "4Fe + 3O2 → 2Fe2O3"
+    ],
+    "atomic_radius": "66",
+    "group": 16,
+    "period": 2
+  },
+  "9": {
+    "symbol": "F",
+    "name": "فلوئور",
+    "atomic_mass": "18.998",
+    "category": "nonmetal",
+    "appearance": "گاز زرد-پایین",
+    "properties": "واکنش‌پذیرترین هالوژن؛ بسیار سمی؛ قوی‌ترین عامل اکسیدکننده؛ هرگز تنهایی یافت نمی‌شود",
+    "notable_compounds": [
+      "HF",
+      "SF6"
+    ],
+    "notable_reactions": [
+      "H2 + F2 → 2HF",
+      "2F2 + 2H2O → O2 + 4HF"
+    ],
+    "atomic_radius": "64",
+    "group": 17,
+    "period": 2
+  },
+  "10": {
+    "symbol": "Ne",
+    "name": "نئون",
+    "atomic_mass": "20.1797",
+    "category": "noble_gas",
+    "appearance": "گاز بی‌رنگ (نورانی قرمز)",
+    "properties": "بی‌واکنش؛ در تابلوهای نئونی",
+    "notable_compounds": [],
+    "notable_reactions": [],
+    "atomic_radius": "62",
+    "group": 18,
+    "period": 2
+  },
+  "11": {
+    "symbol": "Na",
+    "name": "سدیم",
+    "atomic_mass": "22.9897",
+    "category": "alkali_metal",
+    "appearance": "فلز نرم نقره‌ای",
+    "properties": "بسیار واکنش‌پذیر؛ ضروری برای حیات؛ مهم در تنظیم مایعات بدن؛ نرم و برش‌پذیر",
+    "notable_compounds": [
+      "NaCl",
+      "NaOH"
+    ],
+    "notable_reactions": [
+      "2Na + 2H2O → 2NaOH + H2",
+      "2Na + Cl2 → 2NaCl",
+      "Na + O2 → Na2O2",
+      "2Na + 2NH3 → 2NaNH2 + H2"
+    ],
+    "atomic_radius": "186",
+    "group": 1,
+    "period": 3
+  },
+  "12": {
+    "symbol": "Mg",
+    "name": "منیزیم",
+    "atomic_mass": "24.305",
+    "category": "transition_metal",
+    "appearance": "فلز نقره‌ای خاکستری",
+    "properties": "سبک؛ قابل اشتعال در حالت پودری؛ مهم برای استخوان‌ها؛ عنصر 8 زمین",
+    "notable_compounds": [
+      "MgO",
+      "Mg(OH)2"
+    ],
+    "notable_reactions": [
+      "2Mg + O2 → 2MgO",
+      "Mg + 2HCl → MgCl2 + H2",
+      "Mg + H2O → MgO + H2",
+      "Mg + Cl2 → MgCl2"
+    ],
+    "atomic_radius": "160",
+    "group": 2,
+    "period": 3
+  },
+  "13": {
+    "symbol": "Al",
+    "name": "آلومینیوم",
+    "atomic_mass": "26.9815",
+    "category": "transition_metal",
+    "appearance": "فلز سبک نقره‌ای",
+    "properties": "فلز سبک رایج؛ خوردگی کم بادلیل اکسید حفاظتی؛ رسانای خوب الکتریسیته؛ آسان‌تر قالب‌ریزی",
+    "notable_compounds": [
+      "Al2O3",
+      "AlCl3"
+    ],
+    "notable_reactions": [
+      "2Al + 3Cl2 → 2AlCl3",
+      "4Al + 3O2 → 2Al2O3",
+      "2Al + 2NaOH + 2H2O → 2NaAlO2 + 3H2"
+    ],
+    "atomic_radius": "143",
+    "group": 13,
+    "period": 3
+  },
+  "14": {
+    "symbol": "Si",
+    "name": "سیلسیم",
+    "atomic_mass": "28.085",
+    "category": "metalloid",
+    "appearance": "نیمه‌رسانای خاکستری براق",
+    "properties": "نیم‌رسانای مهم؛ دومین عنصر فراوان در پوسته زمین؛ پایهٔ شن و سیمان",
+    "notable_compounds": [
+      "SiO2",
+      "SiC"
+    ],
+    "notable_reactions": [],
+    "atomic_radius": "117",
+    "group": 14,
+    "period": 3
+  },
+  "15": {
+    "symbol": "P",
+    "name": "فسفر",
+    "atomic_mass": "30.974",
+    "category": "nonmetal",
+    "appearance": "چند آلوتروپ: سفید، قرمز",
+    "properties": "فعال شیمیایی؛ در کودهای زراعی کاربرد دارد؛ چندین آلوتروپ (سفید، قرمز، سیاه)",
+    "notable_compounds": [
+      "H3PO4",
+      "P2O5"
+    ],
+    "notable_reactions": [],
+    "atomic_radius": "110",
+    "group": 15,
+    "period": 3
+  },
+  "16": {
+    "symbol": "S",
+    "name": "گوگرد",
+    "atomic_mass": "32.06",
+    "category": "nonmetal",
+    "appearance": "جامد زرد روشن",
+    "properties": "در ترکیبات کاهنده و اکسیدکننده کاربرد؛ بو نامطبوع‌اش مشخص‌است؛ تولید باتری",
+    "notable_compounds": [
+      "SO2",
+      "H2S"
+    ],
+    "notable_reactions": [
+      "S + O2 → SO2",
+      "2S + O2 → 2SO (بدون کاتالیزور)",
+      "S + 2HNO3 → SO2 + 2NO2 + H2O"
+    ],
+    "atomic_radius": "104",
+    "group": 16,
+    "period": 3
+  },
+  "17": {
+    "symbol": "Cl",
+    "name": "کلر",
+    "atomic_mass": "35.45",
+    "category": "nonmetal",
+    "appearance": "گاز سبز-زردی",
+    "properties": "هالوژن؛ ضدعفونی‌کننده؛ زردی رنگ؛ گاز درخشان؛ در تصفیه آب رایج",
+    "notable_compounds": [
+      "HCl",
+      "NaCl"
+    ],
+    "notable_reactions": [
+      "H2 + Cl2 → 2HCl",
+      "2Fe + 3Cl2 → 2FeCl3",
+      "2Na + Cl2 → 2NaCl"
+    ],
+    "atomic_radius": "99",
+    "group": 17,
+    "period": 3
+  },
+  "18": {
+    "symbol": "Ar",
+    "name": "آرگون",
+    "atomic_mass": "39.948",
+    "category": "noble_gas",
+    "appearance": "گاز بی‌رنگ",
+    "properties": "بی‌واکنش؛ در لامپ‌های فیلامنتی",
+    "notable_compounds": [],
+    "notable_reactions": [],
+    "atomic_radius": "97",
+    "group": 18,
+    "period": 3
+  },
+  "19": {
+    "symbol": "K",
+    "name": "پتاسیم",
+    "atomic_mass": "39.0983",
+    "category": "alkali_metal",
+    "appearance": "فلز نرم نقره‌ای",
+    "properties": "بسیار واکنش‌پذیر؛ ضروری برای حیات؛ مهم در تنظیم قلب و عضلات؛ از فلزات نرم",
+    "notable_compounds": [
+      "KCl",
+      "K2CO3"
+    ],
+    "notable_reactions": [
+      "2K + 2H2O → 2KOH + H2",
+      "2K + Cl2 → 2KCl",
+      "K + O2 → KO2"
+    ],
+    "atomic_radius": "227",
+    "group": 1,
+    "period": 4
+  },
+  "20": {
+    "symbol": "Ca",
+    "name": "کلسیم",
+    "atomic_mass": "40.078",
+    "category": "transition_metal",
+    "appearance": "فلز نقره‌ای خاکستری",
+    "properties": "ضروری برای استخوان‌ها و دندان‌ها؛ دومین عنصر فراوان بدن؛ مهم در انقباض عضلات",
+    "notable_compounds": [
+      "CaCO3",
+      "Ca(OH)2"
+    ],
+    "notable_reactions": [
+      "Ca + 2HCl → CaCl2 + H2",
+      "Ca + O2 → CaO",
+      "Ca + H2O → Ca(OH)2 + H2"
+    ],
+    "atomic_radius": "197",
+    "group": 2,
+    "period": 4
+  },
+  "21": {
+    "symbol": "Sc",
+    "name": "اسکاندیم",
+    "atomic_mass": "44.9559",
+    "category": "transition_metal",
+    "appearance": "فلز خاکستری براق",
+    "properties": "فلز انتقالی کم‌درخشان",
+    "notable_compounds": [
+      "Sc2O3"
+    ],
+    "notable_reactions": [],
+    "atomic_radius": "162",
+    "group": 3,
+    "period": 4
+  },
+  "22": {
+    "symbol": "Ti",
+    "name": "تیتانیوم",
+    "atomic_mass": "47.867",
+    "category": "transition_metal",
+    "appearance": "فلز خاکستری براق",
+    "properties": "سخت؛ مقاوم به خوردگی و دمای بالا",
+    "notable_compounds": [
+      "TiO2",
+      "TiCl4"
+    ],
+    "notable_reactions": [],
+    "atomic_radius": "147",
+    "group": 4,
+    "period": 4
+  },
+  "23": {
+    "symbol": "V",
+    "name": "وانادیوم",
+    "atomic_mass": "50.9415",
+    "category": "transition_metal",
+    "appearance": "فلز خاکستری سفید",
+    "properties": "سخت و مقاوم؛ در آلیاژها",
+    "notable_compounds": [
+      "V2O5"
+    ],
+    "notable_reactions": [],
+    "atomic_radius": "134",
+    "group": 5,
+    "period": 4
+  },
+  "24": {
+    "symbol": "Cr",
+    "name": "کروم",
+    "atomic_mass": "51.9961",
+    "category": "transition_metal",
+    "appearance": "فلز نقره‌ای براق",
+    "properties": "مقاوم به خوردگی؛ براق‌کننده",
+    "notable_compounds": [
+      "Cr2O3"
+    ],
+    "notable_reactions": [],
+    "atomic_radius": "130",
+    "group": 6,
+    "period": 4
+  },
+  "25": {
+    "symbol": "Mn",
+    "name": "منگنز",
+    "atomic_mass": "54.938",
+    "category": "transition_metal",
+    "appearance": "فلز خاکستری-سفید سخت",
+    "properties": "در فولاد و باتری‌ها",
+    "notable_compounds": [
+      "MnO2"
+    ],
+    "notable_reactions": [],
+    "atomic_radius": "135",
+    "group": 7,
+    "period": 4
+  },
+  "26": {
+    "symbol": "Fe",
+    "name": "آهن",
+    "atomic_mass": "55.845",
+    "category": "transition_metal",
+    "appearance": "فلز خاکستری مغناطیسی",
+    "properties": "فلز رایج؛ قابل زنگ خوردن؛ مغناطیسی؛ مهم برای حمل‌ونقل اکسیژن در خون",
+    "notable_compounds": [
+      "Fe2O3",
+      "Fe3O4"
+    ],
+    "notable_reactions": [
+      "2Fe + 3Cl2 → 2FeCl3",
+      "3Fe + 4H2O → Fe3O4 + 4H2",
+      "Fe + 2HCl → FeCl2 + H2",
+      "4Fe + 3O2 → 2Fe2O3"
+    ],
+    "atomic_radius": "132",
+    "group": 8,
+    "period": 4
+  },
+  "27": {
+    "symbol": "Co",
+    "name": "کبالت",
+    "atomic_mass": "58.9332",
+    "category": "transition_metal",
+    "appearance": "فلز خاکستری براق",
+    "properties": "مغناطیسی؛ در باتری‌ها",
+    "notable_compounds": [
+      "CoO"
+    ],
+    "notable_reactions": [],
+    "atomic_radius": "129",
+    "group": 9,
+    "period": 4
+  },
+  "28": {
+    "symbol": "Ni",
+    "name": "نیکل",
+    "atomic_mass": "58.6934",
+    "category": "transition_metal",
+    "appearance": "فلز نقره‌ای براق",
+    "properties": "مقاوم؛ در سکه‌ها و آلیاژها",
+    "notable_compounds": [
+      "NiO"
+    ],
+    "notable_reactions": [],
+    "atomic_radius": "124",
+    "group": 10,
+    "period": 4
+  },
+  "29": {
+    "symbol": "Cu",
+    "name": "مس",
+    "atomic_mass": "63.546",
+    "category": "transition_metal",
+    "appearance": "فلز قرمز-نارنجی نرم",
+    "properties": "رسانای خوب برق و حرارت؛ کاربرد در سیم‌کشی الکتریکی؛ ضدعفونی‌کننده طبیعی",
+    "notable_compounds": [
+      "CuO",
+      "CuSO4"
+    ],
+    "notable_reactions": [
+      "Cu + 2H2SO4 → CuSO4 + SO2 + 2H2O",
+      "2Cu + O2 → 2CuO",
+      "Cu + 2AgNO3 → Cu(NO3)2 + 2Ag"
+    ],
+    "atomic_radius": "128",
+    "group": 11,
+    "period": 4
+  },
+  "30": {
+    "symbol": "Zn",
+    "name": "روی",
+    "atomic_mass": "65.38",
+    "category": "transition_metal",
+    "appearance": "فلز نقره‌ای براق",
+    "properties": "مقاوم به خوردگی؛ در سفید‌کاری استفاده می‌شود؛ مهم برای سیستم ایمنی",
+    "notable_compounds": [
+      "ZnO"
+    ],
+    "notable_reactions": [
+      "Zn + 2HCl → ZnCl2 + H2",
+      "2Zn + O2 → 2ZnO",
+      "Zn + H2SO4 → ZnSO4 + H2"
+    ],
+    "atomic_radius": "134",
+    "group": 12,
+    "period": 4
+  },
+  "31": {
+    "symbol": "Ga",
+    "name": "گالیوم",
+    "atomic_mass": "69.723",
+    "category": "transition_metal",
+    "appearance": "فلز نقره‌ای براق",
+    "properties": "کم نقطهٔ ذوب (29°C)؛ نیم‌رسانا",
+    "notable_compounds": [
+      "Ga2O3"
+    ],
+    "notable_reactions": [],
+    "atomic_radius": "141",
+    "group": 13,
+    "period": 4
+  },
+  "32": {
+    "symbol": "Ge",
+    "name": "ژرمانیوم",
+    "atomic_mass": "72.635",
+    "category": "metalloid",
+    "appearance": "جامد خاکستری براق",
+    "properties": "نیم‌رسانا؛ در الکترونیک",
+    "notable_compounds": [
+      "GeO2"
+    ],
+    "notable_reactions": [],
+    "atomic_radius": "122",
+    "group": 14,
+    "period": 4
+  },
+  "33": {
+    "symbol": "As",
+    "name": "آرسنیک",
+    "atomic_mass": "74.9216",
+    "category": "metalloid",
+    "appearance": "جامد خاکستری براق",
+    "properties": "سمی؛ شبه‌فلز",
+    "notable_compounds": [
+      "As2O3"
+    ],
+    "notable_reactions": [],
+    "atomic_radius": "119",
+    "group": 15,
+    "period": 4
+  },
+  "34": {
+    "symbol": "Se",
+    "name": "سلنیوم",
+    "atomic_mass": "78.971",
+    "category": "nonmetal",
+    "appearance": "جامد قرمز-سیاه",
+    "properties": "نیم‌رسانا؛ حساس به نور",
+    "notable_compounds": [
+      "H2Se"
+    ],
+    "notable_reactions": [],
+    "atomic_radius": "119",
+    "group": 16,
+    "period": 4
+  },
+  "35": {
+    "symbol": "Br",
+    "name": "برم",
+    "atomic_mass": "79.904",
+    "category": "nonmetal",
+    "appearance": "مایع قرمز-قهوه‌ای",
+    "properties": "هالوژن؛ بخار سمی",
+    "notable_compounds": [
+      "HBr"
+    ],
+    "notable_reactions": [],
+    "atomic_radius": "114",
+    "group": 17,
+    "period": 4
+  },
+  "36": {
+    "symbol": "Kr",
+    "name": "کریپتون",
+    "atomic_mass": "83.798",
+    "category": "noble_gas",
+    "appearance": "گاز بی‌رنگ",
+    "properties": "بی‌واکنش؛ در لامپ‌های فشار",
+    "notable_compounds": [],
+    "notable_reactions": [],
+    "atomic_radius": "110",
+    "group": 18,
+    "period": 4
+  },
+  "37": {
+    "symbol": "Rb",
+    "name": "روبیدیم",
+    "atomic_mass": "85.4678",
+    "category": "alkali_metal",
+    "appearance": "فلز نرم نقره‌ای",
+    "properties": "بسیار واکنش‌پذیر",
+    "notable_compounds": [
+      "RbOH"
+    ],
+    "notable_reactions": [
+      "2Rb + 2H2O → 2RbOH + H2"
+    ],
+    "atomic_radius": "248",
+    "group": 1,
+    "period": 5
+  },
+  "38": {
+    "symbol": "Sr",
+    "name": "استرونتیوم",
+    "atomic_mass": "87.62",
+    "category": "transition_metal",
+    "appearance": "فلز نقره‌ای براق",
+    "properties": "به‌نسبت واکنش‌پذیر",
+    "notable_compounds": [
+      "SrCO3"
+    ],
+    "notable_reactions": [],
+    "atomic_radius": "215",
+    "group": 2,
+    "period": 5
+  },
+  "39": {
+    "symbol": "Y",
+    "name": "ایتریم",
+    "atomic_mass": "88.9059",
+    "category": "transition_metal",
+    "appearance": "فلز خاکستری براق",
+    "properties": "مانند لانتانیدها",
+    "notable_compounds": [
+      "Y2O3"
+    ],
+    "notable_reactions": [],
+    "atomic_radius": "180",
+    "group": 3,
+    "period": 5
+  },
+  "40": {
+    "symbol": "Zr",
+    "name": "زیرکونیوم",
+    "atomic_mass": "91.224",
+    "category": "transition_metal",
+    "appearance": "فلز خاکستری براق",
+    "properties": "مقاوم؛ در رآکتورهای هسته‌ای",
+    "notable_compounds": [
+      "ZrO2"
+    ],
+    "notable_reactions": [],
+    "atomic_radius": "160",
+    "group": 4,
+    "period": 5
+  },
+  "41": {
+    "symbol": "Nb",
+    "name": "نیوبیوم",
+    "atomic_mass": "92.9064",
+    "category": "transition_metal",
+    "appearance": "فلز خاکستری براق",
+    "properties": "سخت و مقاوم دما",
+    "notable_compounds": [
+      "Nb2O5"
+    ],
+    "notable_reactions": [],
+    "atomic_radius": "147",
+    "group": 5,
+    "period": 5
+  },
+  "42": {
+    "symbol": "Mo",
+    "name": "مولیبدن",
+    "atomic_mass": "95.95",
+    "category": "transition_metal",
+    "appearance": "فلز خاکستری براق",
+    "properties": "دمای ذوب بسیار بالا",
+    "notable_compounds": [
+      "MoO3"
+    ],
+    "notable_reactions": [],
+    "atomic_radius": "140",
+    "group": 6,
+    "period": 5
+  },
+  "43": {
+    "symbol": "Tc",
+    "name": "تکنتیوم",
+    "atomic_mass": "98",
+    "category": "transition_metal",
+    "appearance": "فلز خاکستری براق",
+    "properties": "اولین عنصر مصنوعی/رادیواکتیو",
+    "notable_compounds": [],
+    "notable_reactions": [],
+    "atomic_radius": "136",
+    "group": 7,
+    "period": 5
+  },
+  "44": {
+    "symbol": "Ru",
+    "name": "روتنیم",
+    "atomic_mass": "101.07",
+    "category": "transition_metal",
+    "appearance": "فلز خاکستری براق",
+    "properties": "مقاوم به خوردگی",
+    "notable_compounds": [
+      "RuO4"
+    ],
+    "notable_reactions": [],
+    "atomic_radius": "134",
+    "group": 8,
+    "period": 5
+  },
+  "45": {
+    "symbol": "Rh",
+    "name": "رودیم",
+    "atomic_mass": "102.9055",
+    "category": "transition_metal",
+    "appearance": "فلز نقره‌ای براق",
+    "properties": "بسیار مقاوم؛ گران‌قیمت",
+    "notable_compounds": [],
+    "notable_reactions": [],
+    "atomic_radius": "134",
+    "group": 9,
+    "period": 5
+  },
+  "46": {
+    "symbol": "Pd",
+    "name": "پالادیوم",
+    "atomic_mass": "106.42",
+    "category": "transition_metal",
+    "appearance": "فلز نقره‌ای براق",
+    "properties": "جذب کننده هیدروژن",
+    "notable_compounds": [],
+    "notable_reactions": [],
+    "atomic_radius": "137",
+    "group": 10,
+    "period": 5
+  },
+  "47": {
+    "symbol": "Ag",
+    "name": "نقره",
+    "atomic_mass": "107.8682",
+    "category": "transition_metal",
+    "appearance": "فلز نقره‌ای براق",
+    "properties": "فلز گران‌قیمت؛ بسیار مقاوم؛ بهترین رسانای الکتریسیته و حرارت؛ کاربرد در زیورآلات",
+    "notable_compounds": [
+      "AgCl"
+    ],
+    "notable_reactions": [
+      "2Ag + Cl2 → 2AgCl",
+      "Ag + 2HNO3 → AgNO3 + NO2 + H2O",
+      "3Ag + 4HNO3 → 3AgNO3 + NO + 2H2O"
+    ],
+    "atomic_radius": "144",
+    "group": 11,
+    "period": 5
+  },
+  "48": {
+    "symbol": "Cd",
+    "name": "کادمیم",
+    "atomic_mass": "112.411",
+    "category": "transition_metal",
+    "appearance": "فلز نقره‌ای نرم",
+    "properties": "سمی؛ در باتری‌ها",
+    "notable_compounds": [
+      "CdO"
+    ],
+    "notable_reactions": [],
+    "atomic_radius": "144",
+    "group": 12,
+    "period": 5
+  },
+  "49": {
+    "symbol": "In",
+    "name": "ایندیوم",
+    "atomic_mass": "114.818",
+    "category": "transition_metal",
+    "appearance": "فلز نقره‌ای براق نرم",
+    "properties": "کم نقطهٔ ذوب",
+    "notable_compounds": [
+      "In2O3"
+    ],
+    "notable_reactions": [],
+    "atomic_radius": "167",
+    "group": 13,
+    "period": 5
+  },
+  "50": {
+    "symbol": "Sn",
+    "name": "قلع",
+    "atomic_mass": "118.71",
+    "category": "transition_metal",
+    "appearance": "فلز نقره‌ای براق",
+    "properties": "در آلیاژها و پوشش‌دهی",
+    "notable_compounds": [
+      "SnO2"
+    ],
+    "notable_reactions": [],
+    "atomic_radius": "140",
+    "group": 14,
+    "period": 5
+  },
+  "51": {
+    "symbol": "Sb",
+    "name": "آنتیموان",
+    "atomic_mass": "121.76",
+    "category": "metalloid",
+    "appearance": "جامد خاکستری براق",
+    "properties": "شبه‌فلز؛ مشابه آرسنیک",
+    "notable_compounds": [
+      "Sb2O3"
+    ],
+    "notable_reactions": [],
+    "atomic_radius": "133",
+    "group": 15,
+    "period": 5
+  },
+  "52": {
+    "symbol": "Te",
+    "name": "تلوریوم",
+    "atomic_mass": "127.6",
+    "category": "metalloid",
+    "appearance": "جامد نقره‌ای براق",
+    "properties": "نیم‌رسانا",
+    "notable_compounds": [
+      "H2Te"
+    ],
+    "notable_reactions": [],
+    "atomic_radius": "142",
+    "group": 16,
+    "period": 5
+  },
+  "53": {
+    "symbol": "I",
+    "name": "ید",
+    "atomic_mass": "126.9045",
+    "category": "nonmetal",
+    "appearance": "جامد سیاه‌مایل-بنفش براق",
+    "properties": "هالوژن؛ ضروری برای تیروئید",
+    "notable_compounds": [
+      "KI",
+      "I2"
+    ],
+    "notable_reactions": [],
+    "atomic_radius": "133",
+    "group": 17,
+    "period": 5
+  },
+  "54": {
+    "symbol": "Xe",
+    "name": "زنون",
+    "atomic_mass": "131.293",
+    "category": "noble_gas",
+    "appearance": "گاز بی‌رنگ",
+    "properties": "بی‌واکنش؛ در لامپ‌های صاف",
+    "notable_compounds": [],
+    "notable_reactions": [],
+    "atomic_radius": "130",
+    "group": 18,
+    "period": 5
+  },
+  "55": {
+    "symbol": "Cs",
+    "name": "سزیم",
+    "atomic_mass": "132.9055",
+    "category": "alkali_metal",
+    "appearance": "فلز نرم زرد-نقره‌ای",
+    "properties": "بسیار واکنش‌پذیر",
+    "notable_compounds": [
+      "CsCl"
+    ],
+    "notable_reactions": [
+      "2Cs + 2H2O → 2CsOH + H2"
+    ],
+    "atomic_radius": "265",
+    "group": 1,
+    "period": 6
+  },
+  "56": {
+    "symbol": "Ba",
+    "name": "باریم",
+    "atomic_mass": "137.327",
+    "category": "transition_metal",
+    "appearance": "فلز نقره‌ای براق",
+    "properties": "واکنش‌پذیر؛ در سورته‌های مختلف",
+    "notable_compounds": [
+      "BaCO3"
+    ],
+    "notable_reactions": [],
+    "atomic_radius": "222",
+    "group": 2,
+    "period": 6
+  },
+  "57": {
+    "symbol": "La",
+    "name": "لانتانوم",
+    "atomic_mass": "138.9055",
+    "category": "actinide_or_lanthanide",
+    "appearance": "فلز خاکستری براق",
+    "properties": "اول سری لانتانیدها",
+    "notable_compounds": [
+      "La2O3"
+    ],
+    "notable_reactions": [],
+    "atomic_radius": "187",
+    "group": 3,
+    "period": 6
+  },
+  "58": {
+    "symbol": "Ce",
+    "name": "سریم",
+    "atomic_mass": "140.116",
+    "category": "actinide_or_lanthanide",
+    "appearance": "فلز خاکستری براق",
+    "properties": "پرافزایی‌ترین لانتانید",
+    "notable_compounds": [
+      "CeO2"
+    ],
+    "notable_reactions": [],
+    "atomic_radius": "182",
+    "group": 3,
+    "period": 6
+  },
+  "59": {
+    "symbol": "Pr",
+    "name": "پراسئودیمیم",
+    "atomic_mass": "140.9077",
+    "category": "actinide_or_lanthanide",
+    "appearance": "فلز خاکستری براق",
+    "properties": "جزء سری لانتانیدها",
+    "notable_compounds": [
+      "Pr2O3"
+    ],
+    "notable_reactions": [],
+    "atomic_radius": "182",
+    "group": 3,
+    "period": 6
+  },
+  "60": {
+    "symbol": "Nd",
+    "name": "نئودیمیم",
+    "atomic_mass": "144.242",
+    "category": "actinide_or_lanthanide",
+    "appearance": "فلز خاکستری براق",
+    "properties": "در آهن‌رباهای قوی",
+    "notable_compounds": [
+      "Nd2O3"
+    ],
+    "notable_reactions": [],
+    "atomic_radius": "181",
+    "group": 3,
+    "period": 6
+  },
+  "61": {
+    "symbol": "Pm",
+    "name": "پرومتیوم",
+    "atomic_mass": "145",
+    "category": "actinide_or_lanthanide",
+    "appearance": "فلز خاکستری براق",
+    "properties": "بدون ایزوتوپ پایدار",
+    "notable_compounds": [],
+    "notable_reactions": [],
+    "atomic_radius": "180",
+    "group": 3,
+    "period": 6
+  },
+  "62": {
+    "symbol": "Sm",
+    "name": "ساماریوم",
+    "atomic_mass": "150.36",
+    "category": "actinide_or_lanthanide",
+    "appearance": "فلز خاکستری براق",
+    "properties": "در مغناطیس‌های دائمی",
+    "notable_compounds": [
+      "SmO"
+    ],
+    "notable_reactions": [],
+    "atomic_radius": "180",
+    "group": 3,
+    "period": 6
+  },
+  "63": {
+    "symbol": "Eu",
+    "name": "اروپیم",
+    "atomic_mass": "151.964",
+    "category": "actinide_or_lanthanide",
+    "appearance": "فلز نقره‌ای براق نرم",
+    "properties": "در فسفرها و آهن‌رباها",
+    "notable_compounds": [
+      "EuO"
+    ],
+    "notable_reactions": [],
+    "atomic_radius": "179",
+    "group": 3,
+    "period": 6
+  },
+  "64": {
+    "symbol": "Gd",
+    "name": "گادولینیوم",
+    "atomic_mass": "157.25",
+    "category": "actinide_or_lanthanide",
+    "appearance": "فلز خاکستری براق",
+    "properties": "مغناطیسی قوی",
+    "notable_compounds": [
+      "Gd2O3"
+    ],
+    "notable_reactions": [],
+    "atomic_radius": "178",
+    "group": 3,
+    "period": 6
+  },
+  "65": {
+    "symbol": "Tb",
+    "name": "تربیم",
+    "atomic_mass": "158.9254",
+    "category": "actinide_or_lanthanide",
+    "appearance": "فلز خاکستری براق",
+    "properties": "مغناطیسی قوی",
+    "notable_compounds": [
+      "Tb2O3"
+    ],
+    "notable_reactions": [],
+    "atomic_radius": "177",
+    "group": 3,
+    "period": 6
+  },
+  "66": {
+    "symbol": "Dy",
+    "name": "دیسبروزیم",
+    "atomic_mass": "162.5",
+    "category": "actinide_or_lanthanide",
+    "appearance": "فلز خاکستری براق",
+    "properties": "مغناطیسی قوی",
+    "notable_compounds": [
+      "DyO"
+    ],
+    "notable_reactions": [],
+    "atomic_radius": "176",
+    "group": 3,
+    "period": 6
+  },
+  "67": {
+    "symbol": "Ho",
+    "name": "هولمیوم",
+    "atomic_mass": "164.9303",
+    "category": "actinide_or_lanthanide",
+    "appearance": "فلز خاکستری براق",
+    "properties": "مغناطیسی قوی",
+    "notable_compounds": [
+      "HoO"
+    ],
+    "notable_reactions": [],
+    "atomic_radius": "175",
+    "group": 3,
+    "period": 6
+  },
+  "68": {
+    "symbol": "Er",
+    "name": "اربیم",
+    "atomic_mass": "167.259",
+    "category": "actinide_or_lanthanide",
+    "appearance": "فلز خاکستری براق",
+    "properties": "در فناورانت و لیزرها",
+    "notable_compounds": [
+      "Er2O3"
+    ],
+    "notable_reactions": [],
+    "atomic_radius": "174",
+    "group": 3,
+    "period": 6
+  },
+  "69": {
+    "symbol": "Tm",
+    "name": "تولیوم",
+    "atomic_mass": "168.9342",
+    "category": "actinide_or_lanthanide",
+    "appearance": "فلز خاکستری براق",
+    "properties": "کمیاب‌ترین لانتانید",
+    "notable_compounds": [
+      "TmO"
+    ],
+    "notable_reactions": [],
+    "atomic_radius": "173",
+    "group": 3,
+    "period": 6
+  },
+  "70": {
+    "symbol": "Yb",
+    "name": "ایتربیوم",
+    "atomic_mass": "173.045",
+    "category": "actinide_or_lanthanide",
+    "appearance": "فلز نقره‌ای براق نرم",
+    "properties": "کم‌تر سخت",
+    "notable_compounds": [
+      "YbO"
+    ],
+    "notable_reactions": [],
+    "atomic_radius": "172",
+    "group": 3,
+    "period": 6
+  },
+  "71": {
+    "symbol": "Lu",
+    "name": "لوتتیوم",
+    "atomic_mass": "174.967",
+    "category": "actinide_or_lanthanide",
+    "appearance": "فلز خاکستری براق",
+    "properties": "آخر سری لانتانیدها",
+    "notable_compounds": [
+      "Lu2O3"
+    ],
+    "notable_reactions": [],
+    "atomic_radius": "172",
+    "group": 3,
+    "period": 6
+  },
+  "72": {
+    "symbol": "Hf",
+    "name": "هافنیوم",
+    "atomic_mass": "178.49",
+    "category": "transition_metal",
+    "appearance": "فلز خاکستری براق",
+    "properties": "مقاوم به دما",
+    "notable_compounds": [
+      "HfO2"
+    ],
+    "notable_reactions": [],
+    "atomic_radius": "159",
+    "group": 4,
+    "period": 6
+  },
+  "73": {
+    "symbol": "Ta",
+    "name": "تانتالوم",
+    "atomic_mass": "180.9479",
+    "category": "transition_metal",
+    "appearance": "فلز خاکستری تیره",
+    "properties": "بسیار مقاوم؛ گران‌قیمت",
+    "notable_compounds": [
+      "Ta2O5"
+    ],
+    "notable_reactions": [],
+    "atomic_radius": "146",
+    "group": 5,
+    "period": 6
+  },
+  "74": {
+    "symbol": "W",
+    "name": "تنگستن",
+    "atomic_mass": "183.84",
+    "category": "transition_metal",
+    "appearance": "فلز خاکستری تیره",
+    "properties": "بیشترین نقطهٔ ذوب",
+    "notable_compounds": [
+      "WO3"
+    ],
+    "notable_reactions": [],
+    "atomic_radius": "139",
+    "group": 6,
+    "period": 6
+  },
+  "75": {
+    "symbol": "Re",
+    "name": "رنیوم",
+    "atomic_mass": "186.207",
+    "category": "transition_metal",
+    "appearance": "فلز خاکستری براق",
+    "properties": "کم‌رسانای گرما",
+    "notable_compounds": [],
+    "notable_reactions": [],
+    "atomic_radius": "137",
+    "group": 7,
+    "period": 6
+  },
+  "76": {
+    "symbol": "Os",
+    "name": "اسمیوم",
+    "atomic_mass": "190.23",
+    "category": "transition_metal",
+    "appearance": "فلز خاکستری تیره براق",
+    "properties": "سنگین‌ترین معدن شناخته‌شده",
+    "notable_compounds": [
+      "OsO4"
+    ],
+    "notable_reactions": [],
+    "atomic_radius": "135",
+    "group": 8,
+    "period": 6
+  },
+  "77": {
+    "symbol": "Ir",
+    "name": "ایریدیم",
+    "atomic_mass": "192.217",
+    "category": "transition_metal",
+    "appearance": "فلز خاکستری براق سفید",
+    "properties": "بسیار مقاوم؛ دوم سنگین‌ترین",
+    "notable_compounds": [
+      "IrO2"
+    ],
+    "notable_reactions": [],
+    "atomic_radius": "136",
+    "group": 9,
+    "period": 6
+  },
+  "78": {
+    "symbol": "Pt",
+    "name": "پلاتین",
+    "atomic_mass": "195.085",
+    "category": "transition_metal",
+    "appearance": "فلز نقره‌ای براق",
+    "properties": "بسیار گران‌قیمت و مقاوم",
+    "notable_compounds": [],
+    "notable_reactions": [],
+    "atomic_radius": "139",
+    "group": 10,
+    "period": 6
+  },
+  "79": {
+    "symbol": "Au",
+    "name": "طلا",
+    "atomic_mass": "196.9666",
+    "category": "transition_metal",
+    "appearance": "فلز زرد براق",
+    "properties": "فلز قیمتی؛ رسانای خوب؛ نرم و قابل شکل‌پذیری؛ استفاده در پول و زیورآلات",
+    "notable_compounds": [
+      "Au2O3"
+    ],
+    "notable_reactions": [
+      "Au + 3HNO3 → Au(NO3)3 + 3NO + 3H2O",
+      "2Au + 3Cl2 → 2AuCl3"
+    ],
+    "atomic_radius": "144",
+    "group": 11,
+    "period": 6
+  },
+  "80": {
+    "symbol": "Hg",
+    "name": "جیوه",
+    "atomic_mass": "200.592",
+    "category": "transition_metal",
+    "appearance": "مایع نقره‌ای براق",
+    "properties": "تنها فلز مایع در دما طبیعی",
+    "notable_compounds": [
+      "HgO"
+    ],
+    "notable_reactions": [],
+    "atomic_radius": "149",
+    "group": 12,
+    "period": 6
+  },
+  "81": {
+    "symbol": "Tl",
+    "name": "تالیم",
+    "atomic_mass": "204.3833",
+    "category": "transition_metal",
+    "appearance": "فلز نرم گرام",
+    "properties": "سمی؛ مشابه سرب",
+    "notable_compounds": [
+      "Tl2O"
+    ],
+    "notable_reactions": [],
+    "atomic_radius": "150",
+    "group": 13,
+    "period": 6
+  },
+  "82": {
+    "symbol": "Pb",
+    "name": "سرب",
+    "atomic_mass": "207.2",
+    "category": "transition_metal",
+    "appearance": "فلز نرم خاکستری",
+    "properties": "سمی؛ دارای ایزوتوپ پایدار",
+    "notable_compounds": [
+      "PbO",
+      "PbO2"
+    ],
+    "notable_reactions": [],
+    "atomic_radius": "145",
+    "group": 14,
+    "period": 6
+  },
+  "83": {
+    "symbol": "Bi",
+    "name": "بیسموت",
+    "atomic_mass": "208.9804",
+    "category": "transition_metal",
+    "appearance": "فلز تیره براق",
+    "properties": "بد رسانا برای برق",
+    "notable_compounds": [
+      "Bi2O3"
+    ],
+    "notable_reactions": [],
+    "atomic_radius": "148",
+    "group": 15,
+    "period": 6
+  },
+  "84": {
+    "symbol": "Po",
+    "name": "پولونیوم",
+    "atomic_mass": "209",
+    "category": "metalloid",
+    "appearance": "جامد نقره‌ای براق",
+    "properties": "رادیواکتیو؛ سمی",
+    "notable_compounds": [],
+    "notable_reactions": [],
+    "atomic_radius": "140",
+    "group": 16,
+    "period": 6
+  },
+  "85": {
+    "symbol": "At",
+    "name": "آستاتین",
+    "atomic_mass": "210",
+    "category": "nonmetal",
+    "appearance": "جامد سیاه-خاکستری",
+    "properties": "رادیواکتیو؛ کمیاب",
+    "notable_compounds": [],
+    "notable_reactions": [],
+    "atomic_radius": "140",
+    "group": 17,
+    "period": 6
+  },
+  "86": {
+    "symbol": "Rn",
+    "name": "رادون",
+    "atomic_mass": "222",
+    "category": "noble_gas",
+    "appearance": "گاز بی‌رنگ",
+    "properties": "رادیواکتیو؛ خطرناک برای سلامت",
+    "notable_compounds": [],
+    "notable_reactions": [],
+    "atomic_radius": "145",
+    "group": 18,
+    "period": 6
+  },
+  "87": {
+    "symbol": "Fr",
+    "name": "فرانسیوم",
+    "atomic_mass": "223",
+    "category": "alkali_metal",
+    "appearance": "فلز نرم نقره‌ای",
+    "properties": "رادیواکتیو؛ بسیار نادر",
+    "notable_compounds": [],
+    "notable_reactions": [],
+    "atomic_radius": "348",
+    "group": 1,
+    "period": 7
+  },
+  "88": {
+    "symbol": "Ra",
+    "name": "رادیوم",
+    "atomic_mass": "226",
+    "category": "transition_metal",
+    "appearance": "فلز نقره‌ای براق",
+    "properties": "رادیواکتیو؛ شدیداً سمی",
+    "notable_compounds": [
+      "RaO"
+    ],
+    "notable_reactions": [],
+    "atomic_radius": "283",
+    "group": 2,
+    "period": 7
+  },
+  "89": {
+    "symbol": "Ac",
+    "name": "اکتینیوم",
+    "atomic_mass": "227",
+    "category": "actinide_or_lanthanide",
+    "appearance": "فلز نقره‌ای براق",
+    "properties": "رادیواکتیو؛ اول اکتینیدها",
+    "notable_compounds": [
+      "Ac2O3"
+    ],
+    "notable_reactions": [],
+    "atomic_radius": "215",
+    "group": 3,
+    "period": 7
+  },
+  "90": {
+    "symbol": "Th",
+    "name": "توریم",
+    "atomic_mass": "232.0377",
+    "category": "actinide_or_lanthanide",
+    "appearance": "فلز خاکستری براق",
+    "properties": "رادیواکتیو؛ در سوخت هسته‌ای",
+    "notable_compounds": [
+      "ThO2"
+    ],
+    "notable_reactions": [],
+    "atomic_radius": "206",
+    "group": 3,
+    "period": 7
+  },
+  "91": {
+    "symbol": "Pa",
+    "name": "پروتاکتینیوم",
+    "atomic_mass": "231.0359",
+    "category": "actinide_or_lanthanide",
+    "appearance": "فلز خاکستری براق",
+    "properties": "رادیواکتیو؛ کمیاب",
+    "notable_compounds": [
+      "Pa2O5"
+    ],
+    "notable_reactions": [],
+    "atomic_radius": "200",
+    "group": 3,
+    "period": 7
+  },
+  "92": {
+    "symbol": "U",
+    "name": "اورانیوم",
+    "atomic_mass": "238.0289",
+    "category": "actinide_or_lanthanide",
+    "appearance": "فلز خاکستری براق",
+    "properties": "رادیواکتیو؛ سنگین‌ترین عنصر طبیعی؛ کاربرد در نیروگاه‌های هسته‌ای؛ سمی در تماس",
+    "notable_compounds": [
+      "UO2"
+    ],
+    "notable_reactions": [
+      "U + 2F2 → UF4",
+      "U + Cl2 → UCl4",
+      "U + O2 → UO2 + دیگر اکسیدها"
+    ],
+    "atomic_radius": "196",
+    "group": 3,
+    "period": 7
+  },
+  "93": {
+    "symbol": "Np",
+    "name": "نپتونیوم",
+    "atomic_mass": "237",
+    "category": "actinide_or_lanthanide",
+    "appearance": "فلز خاکستری براق",
+    "properties": "رادیواکتیو؛ مصنوعی",
+    "notable_compounds": [
+      "NpO2"
+    ],
+    "notable_reactions": [],
+    "atomic_radius": "190",
+    "group": 3,
+    "period": 7
+  },
+  "94": {
+    "symbol": "Pu",
+    "name": "پلوتونیوم",
+    "atomic_mass": "244",
+    "category": "actinide_or_lanthanide",
+    "appearance": "فلز سفیدرنگ براق",
+    "properties": "رادیواکتیو؛ در سلاح‌های هسته‌ای",
+    "notable_compounds": [
+      "PuO2"
+    ],
+    "notable_reactions": [],
+    "atomic_radius": "188",
+    "group": 3,
+    "period": 7
+  },
+  "95": {
+    "symbol": "Am",
+    "name": "آمریکیم",
+    "atomic_mass": "243",
+    "category": "actinide_or_lanthanide",
+    "appearance": "فلز خاکستری براق",
+    "properties": "رادیواکتیو؛ مصنوعی",
+    "notable_compounds": [
+      "AmO2"
+    ],
+    "notable_reactions": [],
+    "group": 3,
+    "period": 7
+  },
+  "96": {
+    "symbol": "Cm",
+    "name": "کیوریوم",
+    "atomic_mass": "247",
+    "category": "actinide_or_lanthanide",
+    "appearance": "فلز خاکستری براق",
+    "properties": "رادیواکتیو؛ مصنوعی",
+    "notable_compounds": [
+      "CmO2"
+    ],
+    "notable_reactions": [],
+    "group": 3,
+    "period": 7
+  },
+  "97": {
+    "symbol": "Bk",
+    "name": "برکلیوم",
+    "atomic_mass": "247",
+    "category": "actinide_or_lanthanide",
+    "appearance": "فلز خاکستری براق",
+    "properties": "رادیواکتیو؛ مصنوعی",
+    "notable_compounds": [],
+    "notable_reactions": [],
+    "group": 3,
+    "period": 7
+  },
+  "98": {
+    "symbol": "Cf",
+    "name": "کالیفرنیوم",
+    "atomic_mass": "251",
+    "category": "actinide_or_lanthanide",
+    "appearance": "فلز خاکستری براق",
+    "properties": "رادیواکتیو؛ مصنوعی",
+    "notable_compounds": [],
+    "notable_reactions": [],
+    "group": 3,
+    "period": 7
+  },
+  "99": {
+    "symbol": "Es",
+    "name": "اینشتینیوم",
+    "atomic_mass": "252",
+    "category": "actinide_or_lanthanide",
+    "appearance": "فلز خاکستری براق",
+    "properties": "رادیواکتیو؛ مصنوعی",
+    "notable_compounds": [],
+    "notable_reactions": [],
+    "group": 3,
+    "period": 7
+  },
+  "100": {
+    "symbol": "Fm",
+    "name": "فرمیوم",
+    "atomic_mass": "257",
+    "category": "actinide_or_lanthanide",
+    "appearance": "فلز خاکستری براق",
+    "properties": "رادیواکتیو؛ مصنوعی",
+    "notable_compounds": [],
+    "notable_reactions": [],
+    "group": 3,
+    "period": 7
+  },
+  "101": {
+    "symbol": "Md",
+    "name": "مندلیفیم",
+    "atomic_mass": "258",
+    "category": "actinide_or_lanthanide",
+    "appearance": "فلز خاکستری براق",
+    "properties": "رادیواکتیو؛ مصنوعی",
+    "notable_compounds": [],
+    "notable_reactions": [],
+    "group": 3,
+    "period": 7
+  },
+  "102": {
+    "symbol": "No",
+    "name": "نوبلیوم",
+    "atomic_mass": "259",
+    "category": "actinide_or_lanthanide",
+    "appearance": "فلز خاکستری براق",
+    "properties": "رادیواکتیو؛ مصنوعی",
+    "notable_compounds": [],
+    "notable_reactions": [],
+    "group": 3,
+    "period": 7
+  },
+  "103": {
+    "symbol": "Lr",
+    "name": "لاورنسیم",
+    "atomic_mass": "262",
+    "category": "actinide_or_lanthanide",
+    "appearance": "فلز خاکستری براق",
+    "properties": "رادیواکتیو؛ مصنوعی",
+    "notable_compounds": [],
+    "notable_reactions": [],
+    "group": 3,
+    "period": 7
+  },
+  "104": {
+    "symbol": "Rf",
+    "name": "رادرفوردیم",
+    "atomic_mass": "267",
+    "category": "transition_metal",
+    "appearance": "فلز خاکستری براق",
+    "properties": "رادیواکتیو؛ مصنوعی",
+    "notable_compounds": [],
+    "notable_reactions": [],
+    "group": 4,
+    "period": 7
+  },
+  "105": {
+    "symbol": "Db",
+    "name": "دوبنیوم",
+    "atomic_mass": "268",
+    "category": "transition_metal",
+    "appearance": "فلز خاکستری براق",
+    "properties": "رادیواکتیو؛ مصنوعی",
+    "notable_compounds": [],
+    "notable_reactions": [],
+    "group": 5,
+    "period": 7
+  },
+  "106": {
+    "symbol": "Sg",
+    "name": "سیبورگیوم",
+    "atomic_mass": "271",
+    "category": "transition_metal",
+    "appearance": "فلز خاکستری براق",
+    "properties": "رادیواکتیو؛ مصنوعی",
+    "notable_compounds": [],
+    "notable_reactions": [],
+    "group": 6,
+    "period": 7
+  },
+  "107": {
+    "symbol": "Bh",
+    "name": "بوریوم",
+    "atomic_mass": "272",
+    "category": "transition_metal",
+    "appearance": "فلز خاکستری براق",
+    "properties": "رادیواکتیو؛ مصنوعی",
+    "notable_compounds": [],
+    "notable_reactions": [],
+    "group": 7,
+    "period": 7
+  },
+  "108": {
+    "symbol": "Hs",
+    "name": "هسیوم",
+    "atomic_mass": "270",
+    "category": "transition_metal",
+    "appearance": "فلز خاکستری براق",
+    "properties": "رادیواکتیو؛ مصنوعی",
+    "notable_compounds": [],
+    "notable_reactions": [],
+    "group": 8,
+    "period": 7
+  },
+  "109": {
+    "symbol": "Mt",
+    "name": "مایتنریوم",
+    "atomic_mass": "276",
+    "category": "transition_metal",
+    "appearance": "فلز خاکستری براق",
+    "properties": "رادیواکتیو؛ مصنوعی",
+    "notable_compounds": [],
+    "notable_reactions": [],
+    "group": 9,
+    "period": 7
+  },
+  "110": {
+    "symbol": "Ds",
+    "name": "درمشتاتیوم",
+    "atomic_mass": "281",
+    "category": "transition_metal",
+    "appearance": "فلز خاکستری براق",
+    "properties": "رادیواکتیو؛ مصنوعی",
+    "notable_compounds": [],
+    "notable_reactions": [],
+    "group": 10,
+    "period": 7
+  },
+  "111": {
+    "symbol": "Rg",
+    "name": "رونتگنیوم",
+    "atomic_mass": "280",
+    "category": "transition_metal",
+    "appearance": "فلز خاکستری براق",
+    "properties": "رادیواکتیو؛ مصنوعی",
+    "notable_compounds": [],
+    "notable_reactions": [],
+    "group": 11,
+    "period": 7
+  },
+  "112": {
+    "symbol": "Cn",
+    "name": "کوپرنیکیوم",
+    "atomic_mass": "285",
+    "category": "transition_metal",
+    "appearance": "فلز خاکستری براق",
+    "properties": "رادیواکتیو؛ مصنوعی",
+    "notable_compounds": [],
+    "notable_reactions": [],
+    "group": 12,
+    "period": 7
+  },
+  "113": {
+    "symbol": "Nh",
+    "name": "نیهونیوم",
+    "atomic_mass": "284",
+    "category": "transition_metal",
+    "appearance": "فلز خاکستری براق",
+    "properties": "رادیواکتیو؛ مصنوعی",
+    "notable_compounds": [],
+    "notable_reactions": [],
+    "group": 13,
+    "period": 7
+  },
+  "114": {
+    "symbol": "Fl",
+    "name": "فلروویوم",
+    "atomic_mass": "289",
+    "category": "transition_metal",
+    "appearance": "فلز خاکستری براق",
+    "properties": "رادیواکتیو؛ مصنوعی",
+    "notable_compounds": [],
+    "notable_reactions": [],
+    "group": 14,
+    "period": 7
+  },
+  "115": {
+    "symbol": "Mc",
+    "name": "ماسکویوم",
+    "atomic_mass": "288",
+    "category": "transition_metal",
+    "appearance": "فلز خاکستری براق",
+    "properties": "رادیواکتیو؛ مصنوعی",
+    "notable_compounds": [],
+    "notable_reactions": [],
+    "group": 15,
+    "period": 7
+  },
+  "116": {
+    "symbol": "Lv",
+    "name": "لیورموریوم",
+    "atomic_mass": "293",
+    "category": "transition_metal",
+    "appearance": "فلز خاکستری براق",
+    "properties": "رادیواکتیو؛ مصنوعی",
+    "notable_compounds": [],
+    "notable_reactions": [],
+    "group": 16,
+    "period": 7
+  },
+  "117": {
+    "symbol": "Ts",
+    "name": "تنسیوم",
+    "atomic_mass": "294",
+    "category": "noble_gas",
+    "appearance": "نامشخص",
+    "properties": "رادیواکتیو؛ مصنوعی",
+    "notable_compounds": [],
+    "notable_reactions": [],
+    "group": 17,
+    "period": 7
+  },
+  "118": {
+    "symbol": "Og",
+    "name": "اوگانسون",
+    "atomic_mass": "294",
+    "category": "noble_gas",
+    "appearance": "نامشخص",
+    "properties": "رادیواکتیو؛ مصنوعی",
+    "notable_compounds": [],
+    "notable_reactions": [],
+    "group": 18,
+    "period": 7
+  }
+}
